@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GOLAS Rosetta Ladder</title>
+  <style>
+    body { background:#0b0c10; color:#f1f1f1; font-family:Inter, sans-serif; margin:0; padding:20px; }
+    h1 { text-align:center; margin-bottom:30px; }
+    .ladder { display:flex; flex-direction:column; align-items:center; gap:20px; }
+    .rung { display:grid; grid-template-columns: repeat(4, 1fr); gap:10px; width:100%; max-width:900px; border:1px solid #333; border-radius:12px; padding:12px; background:#11161c; }
+    .cell { padding:8px; text-align:center; border-radius:8px; }
+    .verb { background:#1b2b1b; color:#bbf7d0; font-weight:600; }
+    .canon { background:#2b1b2b; color:#f9f871; }
+    .calc { background:#1b1b2b; color:#93c5fd; }
+    .greek { background:#2b2b1b; color:#fda4af; }
+    .desc { grid-column: span 4; text-align:center; font-size:12px; color:#94a3b8; margin-top:6px; }
+  </style>
+</head>
+<body>
+  <h1>GOLAS Rosetta Ladder</h1>
+  <div class="ladder">
+    <div class="rung">
+      <div class="cell verb">Okukula / Ukukula</div>
+      <div class="cell canon">θ′ (variance)</div>
+      <div class="cell calc">Scatter (x,y)</div>
+      <div class="cell greek">Physis (growth/nature)</div>
+      <div class="desc">Seeds, raw scatter, aperiodic variance in the soil.</div>
+    </div>
+    <div class="rung">
+      <div class="cell verb">Ukuvula</div>
+      <div class="cell canon">θ (grounding)</div>
+      <div class="cell calc">Function y(x)</div>
+      <div class="cell greek">Archē (principle, opening)</div>
+      <div class="desc">Opening a path, grounding scatter into a declared channel.</div>
+    </div>
+    <div class="rung">
+      <div class="cell verb">Ukuzula</div>
+      <div class="cell canon">Σ (compression)</div>
+      <div class="cell calc">Gradient dy/dx</div>
+      <div class="cell greek">Nomos (law, codex)</div>
+      <div class="desc">Foraging, wandering to discover invariants, extracting slope and direction.</div>
+    </div>
+    <div class="rung">
+      <div class="cell verb">Okukona / Ukukona</div>
+      <div class="cell canon">h(t) (collisions)</div>
+      <div class="cell calc">Curvature d²y/dx²</div>
+      <div class="cell greek">Agon (struggle, contest)</div>
+      <div class="desc">Collision, rupture, spectacle, acceleration change, stunting.</div>
+    </div>
+    <div class="rung">
+      <div class="cell verb">Okubona / Ukubona</div>
+      <div class="cell canon">ΔS (ledger)</div>
+      <div class="cell calc">Integral ∫ y dx</div>
+      <div class="cell greek">Theoria (seeing, contemplation)</div>
+      <div class="desc">Witnessing, survival ledger, fruit recorded for the next cycle.</div>
+    </div>
+  </div>
+</body>
+</html>
